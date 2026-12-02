@@ -1,0 +1,115 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+@custom-variant dark (&:is(.dark *));
+
+/* The category standard, set alongside Slack: white surfaces, Slack's ink and greys,
+   Slack blue for selection and links, Slack green for switches and the primary action. */
+:root {
+  --radius: 0.5rem;
+  --background: #ffffff;
+  --foreground: #1d1c1d;
+  --card: #ffffff;
+  --card-foreground: #1d1c1d;
+  --popover: #ffffff;
+  --popover-foreground: #1d1c1d;
+  --primary: #007a5a; /* Slack green: the primary action */
+  --primary-foreground: #ffffff;
+  --blue: #1264a3; /* Slack blue: selection, toggles, links */
+  --blue-foreground: #ffffff;
+  --secondary: #f8f8f8;
+  --secondary-foreground: #1d1c1d;
+  --muted: #f8f8f8;
+  --muted-foreground: #616061;
+  --accent: #e8f5fa; /* selected / hover tint */
+  --accent-foreground: #1264a3;
+  --destructive: #e01e5a;
+  --border: #dddddd;
+  --input: #bbbabb;
+  --ring: #1264a3;
+}
+
+.dark {
+  --background: #1a1d21;
+  --foreground: #d1d2d3;
+  --card: #222529;
+  --card-foreground: #d1d2d3;
+  --popover: #222529;
+  --popover-foreground: #d1d2d3;
+  --primary: #007a5a;
+  --primary-foreground: #ffffff;
+  --blue: #1d9bd1;
+  --blue-foreground: #1a1d21;
+  --secondary: #222529;
+  --secondary-foreground: #d1d2d3;
+  --muted: #222529;
+  --muted-foreground: #ababad;
+  --accent: #1c2d38;
+  --accent-foreground: #1d9bd1;
+  --destructive: #e8577f;
+  --border: #35373b;
+  --input: #565856;
+  --ring: #1d9bd1;
+}
+
+@theme inline {
+  --font-sans: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --font-mono: ui-monospace, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace;
+  --font-emoji: "Apple Color Emoji", "Segoe UI Emoji", "Noto Color Emoji", "Twemoji Mozilla", sans-serif;
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-blue: var(--blue);
+  --color-blue-foreground: var(--blue-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/60;
+  }
+  body {
+    @apply bg-background text-foreground font-sans antialiased;
+    font-size: 15px;
+    line-height: 1.46;
+  }
+  ::selection {
+    background: color-mix(in srgb, var(--blue) 24%, transparent);
+  }
+  * {
+    scrollbar-width: thin;
+    scrollbar-color: var(--input) transparent;
+  }
+  input,
+  textarea {
+    caret-color: var(--foreground);
+    accent-color: var(--blue);
+  }
+  :focus-visible {
+    outline: 2px solid var(--ring);
+    outline-offset: 2px;
+  }
+}
+
+@utility font-emoji {
+  font-family: var(--font-emoji);
+  font-weight: 400;
+}

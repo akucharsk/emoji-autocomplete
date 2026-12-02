@@ -1,0 +1,507 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-02T21:42:35+00:00",
+  "title": "Design System: Emoji Autocomplete",
+  "extensions": {
+    "colorMeta": {
+      "selection-blue": {
+        "role": "primary",
+        "displayName": "Selection Blue",
+        "canonical": "#1264a3",
+        "tonalRamp": [
+          "#000b20",
+          "#002646",
+          "#0d4471",
+          "#20659e",
+          "#4587c3",
+          "#75aadd",
+          "#a4cef7",
+          "#d4f2ff"
+        ]
+      },
+      "selection-tint": {
+        "role": "primary",
+        "displayName": "Selection Tint",
+        "canonical": "#e8f5fa",
+        "tonalRamp": [
+          "#080c0d",
+          "#212628",
+          "#3c4346",
+          "#596367",
+          "#7a8488",
+          "#9ea7aa",
+          "#c3cacd",
+          "#eaeff2"
+        ]
+      },
+      "action-green": {
+        "role": "secondary",
+        "displayName": "Action Green",
+        "canonical": "#007a5a",
+        "tonalRamp": [
+          "#001107",
+          "#002e1e",
+          "#004f39",
+          "#0f7255",
+          "#3e9576",
+          "#72b59a",
+          "#a3d7c1",
+          "#d4f9e8"
+        ]
+      },
+      "canvas": {
+        "role": "neutral",
+        "displayName": "Canvas",
+        "canonical": "#ffffff",
+        "tonalRamp": [
+          "#0b0b0b",
+          "#252525",
+          "#424242",
+          "#616161",
+          "#828282",
+          "#a5a5a5",
+          "#c9c9c9",
+          "#eeeeee"
+        ]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Ink",
+        "canonical": "#1d1c1d",
+        "tonalRamp": [
+          "#0b0b0b",
+          "#252525",
+          "#424242",
+          "#626162",
+          "#838283",
+          "#a5a4a5",
+          "#c9c9c9",
+          "#efeeef"
+        ]
+      },
+      "ink-mute": {
+        "role": "neutral",
+        "displayName": "Ink Mute",
+        "canonical": "#616061",
+        "tonalRamp": [
+          "#0b0b0b",
+          "#252525",
+          "#424242",
+          "#626162",
+          "#838283",
+          "#a5a5a5",
+          "#c9c9c9",
+          "#efeeef"
+        ]
+      },
+      "subtle-surface": {
+        "role": "neutral",
+        "displayName": "Subtle Surface",
+        "canonical": "#f8f8f8",
+        "tonalRamp": [
+          "#0b0b0b",
+          "#252525",
+          "#424242",
+          "#616161",
+          "#828282",
+          "#a5a5a5",
+          "#c9c9c9",
+          "#eeeeee"
+        ]
+      },
+      "border": {
+        "role": "neutral",
+        "displayName": "Border",
+        "canonical": "#dddddd",
+        "tonalRamp": [
+          "#0b0b0b",
+          "#252525",
+          "#424242",
+          "#616161",
+          "#828282",
+          "#a5a5a5",
+          "#c9c9c9",
+          "#eeeeee"
+        ]
+      },
+      "input-stroke": {
+        "role": "neutral",
+        "displayName": "Input Stroke",
+        "canonical": "#bbbabb",
+        "tonalRamp": [
+          "#0b0b0b",
+          "#252525",
+          "#424242",
+          "#626162",
+          "#838283",
+          "#a5a5a5",
+          "#c9c9c9",
+          "#efeeef"
+        ]
+      },
+      "hairline": {
+        "role": "neutral",
+        "displayName": "Hairline",
+        "canonical": "rgba(29, 28, 29, 0.13)",
+        "tonalRamp": []
+      },
+      "destructive": {
+        "role": "tertiary",
+        "displayName": "Alert Raspberry",
+        "canonical": "#e01e5a",
+        "tonalRamp": [
+          "#260003",
+          "#520014",
+          "#83002a",
+          "#b70043",
+          "#e03962",
+          "#fa738a",
+          "#ffa5b3",
+          "#ffd5df"
+        ]
+      },
+      "night-canvas": {
+        "role": "neutral",
+        "displayName": "Night Canvas",
+        "canonical": "#1a1d21",
+        "tonalRamp": [
+          "#0a0b0d",
+          "#232528",
+          "#404246",
+          "#5e6166",
+          "#7f8387",
+          "#a2a5a9",
+          "#c7c9cc",
+          "#edeff1"
+        ]
+      },
+      "night-card": {
+        "role": "neutral",
+        "displayName": "Night Card",
+        "canonical": "#222529",
+        "tonalRamp": [
+          "#0a0b0d",
+          "#232528",
+          "#404245",
+          "#5e6166",
+          "#7f8387",
+          "#a2a5a9",
+          "#c7c9cc",
+          "#edeff1"
+        ]
+      },
+      "night-ink": {
+        "role": "neutral",
+        "displayName": "Night Ink",
+        "canonical": "#d1d2d3",
+        "tonalRamp": [
+          "#0b0b0b",
+          "#252525",
+          "#414243",
+          "#606162",
+          "#818283",
+          "#a4a5a6",
+          "#c8c9ca",
+          "#eeeeef"
+        ]
+      },
+      "night-mute": {
+        "role": "neutral",
+        "displayName": "Night Mute",
+        "canonical": "#ababad",
+        "tonalRamp": [
+          "#0b0b0c",
+          "#252526",
+          "#424243",
+          "#616163",
+          "#828284",
+          "#a5a5a6",
+          "#c9c9ca",
+          "#eeeeef"
+        ]
+      },
+      "night-border": {
+        "role": "neutral",
+        "displayName": "Night Border",
+        "canonical": "#35373b",
+        "tonalRamp": [
+          "#0a0b0c",
+          "#242527",
+          "#404245",
+          "#5f6165",
+          "#808287",
+          "#a3a5a9",
+          "#c8c9cc",
+          "#edeef1"
+        ]
+      },
+      "night-input-stroke": {
+        "role": "neutral",
+        "displayName": "Night Input Stroke",
+        "canonical": "#565856",
+        "tonalRamp": [
+          "#0b0b0b",
+          "#242524",
+          "#414241",
+          "#606260",
+          "#818381",
+          "#a4a5a4",
+          "#c8c9c8",
+          "#eeefee"
+        ]
+      },
+      "night-blue": {
+        "role": "primary",
+        "displayName": "Night Blue",
+        "canonical": "#1d9bd1",
+        "tonalRamp": [
+          "#000d1e",
+          "#002943",
+          "#00496d",
+          "#006a99",
+          "#1f8dbe",
+          "#63afd8",
+          "#98d2f3",
+          "#ccf5ff"
+        ]
+      },
+      "night-tint": {
+        "role": "primary",
+        "displayName": "Night Tint",
+        "canonical": "#1c2d38",
+        "tonalRamp": [
+          "#070c10",
+          "#1d262d",
+          "#37444d",
+          "#53646f",
+          "#738591",
+          "#98a7b2",
+          "#bfcbd3",
+          "#e7f0f6"
+        ]
+      },
+      "night-destructive": {
+        "role": "tertiary",
+        "displayName": "Night Alert Raspberry",
+        "canonical": "#e8577f",
+        "tonalRamp": [
+          "#220006",
+          "#4b001c",
+          "#781236",
+          "#a92751",
+          "#d04e72",
+          "#eb7e97",
+          "#ffacbe",
+          "#ffdae6"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Options page title only."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Section titles; popup title at 15px."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Base text for popup and options."
+      },
+      "body-strong": {
+        "displayName": "Body Strong",
+        "purpose": "Row labels and site hosts."
+      },
+      "note": {
+        "displayName": "Note",
+        "purpose": "Grey explanations and status sentences; base of the in-page panel."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Grey sentence-case group headings."
+      },
+      "key": {
+        "displayName": "Key",
+        "purpose": "Key chips for anything typed."
+      },
+      "emoji": {
+        "displayName": "Emoji",
+        "purpose": "Emoji glyphs only."
+      }
+    },
+    "shadows": [
+      {
+        "name": "floating-card",
+        "value": "0 0 0 1px rgba(29, 28, 29, .13), 0 4px 12px rgba(0, 0, 0, .12)",
+        "purpose": "The in-page suggestion panel on light pages; the 1px ring is its border."
+      },
+      {
+        "name": "floating-card-night",
+        "value": "0 0 0 1px rgba(232, 232, 232, .13), 0 4px 12px rgba(0, 0, 0, .5)",
+        "purpose": "The in-page suggestion panel on dark pages."
+      },
+      {
+        "name": "control-xs",
+        "value": "0 1px 2px 0 rgba(0, 0, 0, .05)",
+        "purpose": "shadcn shadow-xs on outline buttons, inputs and switches; barely visible."
+      }
+    ],
+    "motion": [
+      {
+        "name": "panel-arrive",
+        "value": "90ms cubic-bezier(.16, 1, .3, 1)",
+        "purpose": "In-page panel opens from 50% opacity, 3px rise toward the caret, 98.5% scale."
+      },
+      {
+        "name": "cell-pick",
+        "value": "140ms cubic-bezier(.2, .8, .3, 1)",
+        "purpose": "Picked cell scales from 85% to 100%."
+      },
+      {
+        "name": "reduced-motion",
+        "value": "none",
+        "purpose": "Both in-page animations are removed under prefers-reduced-motion."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "options-column",
+        "value": "720px"
+      },
+      {
+        "name": "md",
+        "value": "768px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Filled green action; the default variant, reserved for the one primary action.",
+      "html": "<button class=\"ds-btn-primary\">Save</button>",
+      "css": ".ds-btn-primary{display:inline-flex;align-items:center;gap:8px;height:36px;padding:8px 16px;border:0;border-radius:6px;background:#007a5a;color:#fff;font:500 14px/1 system-ui, -apple-system, \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, sans-serif;cursor:pointer;transition:background .15s} .ds-btn-primary:hover{background:rgba(0,122,90,.9)} .ds-btn-primary:focus-visible{outline:2px solid #1264a3;outline-offset:2px}"
+    },
+    {
+      "name": "Outline Button",
+      "kind": "button",
+      "refersTo": "button-outline",
+      "description": "The workhorse button: Settings, Turn off, Clear history.",
+      "html": "<button class=\"ds-btn-outline\"><svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"12\" r=\"3\"/><path d=\"M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06A1.65 1.65 0 0 0 4.68 15a1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06A1.65 1.65 0 0 0 9 4.68a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06A1.65 1.65 0 0 0 19.4 9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z\"/></svg>Settings</button>",
+      "css": ".ds-btn-outline{display:inline-flex;align-items:center;gap:8px;height:36px;padding:8px 12px;border:1px solid #dddddd;border-radius:6px;background:#fff;color:#1d1c1d;font:500 14px/1 system-ui, -apple-system, \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, sans-serif;box-shadow:0 1px 2px rgba(0,0,0,.05);cursor:pointer;transition:background .15s,color .15s} .ds-btn-outline:hover{background:#e8f5fa;color:#1264a3} .ds-btn-outline:focus-visible{outline:2px solid #1264a3;outline-offset:2px}"
+    },
+    {
+      "name": "Link Action",
+      "kind": "button",
+      "refersTo": "link-action",
+      "description": "Blue text action at the end of a site row (Reset, Forget, Show all).",
+      "html": "<button class=\"ds-link\">Reset</button>",
+      "css": ".ds-link{background:none;border:0;padding:0;border-radius:4px;color:#1264a3;font:500 14px/1.4 system-ui, -apple-system, \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, sans-serif;cursor:pointer;text-underline-offset:2px} .ds-link:hover{text-decoration:underline} .ds-link:focus-visible{outline:2px solid #1264a3;outline-offset:2px}"
+    },
+    {
+      "name": "Switch",
+      "kind": "custom",
+      "refersTo": "switch-on",
+      "description": "Every on/off setting; green track when on.",
+      "html": "<span class=\"ds-sw-row\"><button class=\"ds-switch\" role=\"switch\" aria-checked=\"true\"><span></span></button><button class=\"ds-switch\" role=\"switch\" aria-checked=\"false\"><span></span></button></span>",
+      "css": ".ds-sw-row{display:inline-flex;gap:12px} .ds-switch{position:relative;width:32px;height:18px;padding:0;border:1px solid transparent;border-radius:9999px;background:#bbbabb;cursor:pointer;transition:background .15s} .ds-switch[aria-checked=\"true\"]{background:#007a5a} .ds-switch span{position:absolute;top:0;left:0;width:16px;height:16px;border-radius:9999px;background:#fff;transition:transform .15s} .ds-switch[aria-checked=\"true\"] span{transform:translateX(14px)} .ds-switch:focus-visible{outline:2px solid #1264a3;outline-offset:2px}"
+    },
+    {
+      "name": "Text Field",
+      "kind": "input",
+      "refersTo": "input",
+      "description": "Single-line field, as in \"add a site\".",
+      "html": "<input class=\"ds-input\" placeholder=\"example.com\">",
+      "css": ".ds-input{height:36px;width:280px;padding:4px 12px;border:1px solid #bbbabb;border-radius:6px;background:transparent;color:#1d1c1d;font:400 14px system-ui, -apple-system, \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, sans-serif;outline:none;box-shadow:0 1px 2px rgba(0,0,0,.05);transition:box-shadow .15s,border-color .15s} .ds-input::placeholder{color:#616061} .ds-input:focus-visible{border-color:#1264a3;box-shadow:0 0 0 3px rgba(18,100,163,.5)}"
+    },
+    {
+      "name": "Segmented Choice",
+      "kind": "chip",
+      "refersTo": "segment-selected",
+      "description": "Joined outline toggles; the selected one is tinted blue.",
+      "html": "<div class=\"ds-seg\"><button aria-pressed=\"true\">16</button><button aria-pressed=\"false\">24</button><button aria-pressed=\"false\">40</button></div>",
+      "css": ".ds-seg{display:inline-flex} .ds-seg button{height:32px;padding:0 12px;border:1px solid #bbbabb;border-left-width:0;background:transparent;color:#1d1c1d;font:500 13px system-ui, -apple-system, \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, sans-serif;cursor:pointer} .ds-seg button:first-child{border-left-width:1px;border-radius:6px 0 0 6px} .ds-seg button:last-child{border-radius:0 6px 6px 0} .ds-seg button:hover{background:#e8f5fa;color:#1264a3} .ds-seg button[aria-pressed=\"true\"]{border-color:#1264a3;border-left-width:1px;background:#e8f5fa;color:#1264a3} .ds-seg button:focus-visible{outline:2px solid #1264a3;outline-offset:2px;position:relative}"
+    },
+    {
+      "name": "On/Off Badge",
+      "kind": "chip",
+      "refersTo": "badge-on",
+      "description": "Site status in lists; On is blue-tinted, Off is grey.",
+      "html": "<span class=\"ds-badge ds-on\">On</span> <span class=\"ds-badge ds-off\">Off <span>· Nov 28, 2026</span></span>",
+      "css": ".ds-badge{display:inline-flex;gap:4px;padding:2px 8px;border-radius:9999px;font:500 12px/1.4 system-ui, -apple-system, \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, sans-serif} .ds-badge span{font-weight:400} .ds-on{background:#e8f5fa;color:#1264a3} .ds-off{background:#f8f8f8;color:#616061}"
+    },
+    {
+      "name": "Site Card",
+      "kind": "card",
+      "refersTo": "site-card",
+      "description": "Popup card: host, why suggestions are on or off, and the site switch.",
+      "html": "<section class=\"ds-site\"><div><p class=\"ds-host\">news.example.com</p><p class=\"ds-status\">Suggestions are on. Type <kbd>:</kbd> and a name, like <kbd>:thu</kbd></p></div><span class=\"ds-mini\"></span></section>",
+      "css": ".ds-site{display:flex;align-items:flex-start;gap:12px;width:300px;padding:14px;border:1px solid #dddddd;border-radius:8px;background:#fff;font-family:system-ui, -apple-system, \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, sans-serif} .ds-site div{flex:1;min-width:0} .ds-host{margin:0;font:600 14px/1.4 system-ui, -apple-system, \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, sans-serif;color:#1d1c1d} .ds-status{margin:2px 0 0;font:400 13px/1.4 system-ui, -apple-system, \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, sans-serif;color:#616061} .ds-status kbd{padding:1px 4px;border-radius:3px;background:rgba(29,28,29,.07);color:#1d1c1d;font:600 12px system-ui, -apple-system, \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, sans-serif} .ds-mini{flex:none;width:32px;height:18px;margin-top:2px;border-radius:9999px;background:#007a5a;box-shadow:inset -15px 0 0 -1px #007a5a,inset -16px 0 0 0 #fff}"
+    },
+    {
+      "name": "Suggestion Grid",
+      "kind": "custom",
+      "refersTo": "suggestion-panel",
+      "description": "The in-page signature: query header, 8-column emoji grid with a blue selected cell, footer preview with the :name:.",
+      "html": "<div class=\"ds-panel\"><div class=\"ds-head\"><span>Emoji matching <b>:thu</b></span><span class=\"ds-hint\"><kbd>esc</kbd> to dismiss</span></div><div class=\"ds-grid\"><span class=\"ds-cell ds-sel\">👍</span><span class=\"ds-cell\">👎</span><span class=\"ds-cell\">⛈️</span><span class=\"ds-cell\">🫰</span><span class=\"ds-cell\">🇱🇹</span><span class=\"ds-cell\">⚡</span></div><div class=\"ds-foot\"><span class=\"ds-big\">👍</span><span class=\"ds-name\">:<b>thu</b>mbsup:</span><span class=\"ds-hint\"><kbd><svg viewBox=\"0 0 24 24\" width=\"11\" height=\"11\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M20 4v7a4 4 0 0 1-4 4H4\"/><path d=\"m9 10-5 5 5 5\"/></svg></kbd> to select</span></div></div>",
+      "css": ".ds-panel{width:334px;background:#fff;color:#1d1c1d;border-radius:8px;overflow:hidden;box-shadow:0 0 0 1px rgba(29,28,29,.13),0 4px 12px rgba(0,0,0,.12);font:400 13px/1.38 system-ui, -apple-system, \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, sans-serif;animation:ds-arrive 90ms cubic-bezier(.16,1,.3,1) both} @keyframes ds-arrive{from{opacity:.5;transform:translateY(3px) scale(.985)}} .ds-head{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:10px 12px 4px;color:#616061} .ds-head b{color:#1d1c1d} .ds-hint{font-size:12px;color:#616061;white-space:nowrap} .ds-grid{display:grid;grid-template-columns:repeat(8,38px);gap:2px;padding:4px 8px 8px} .ds-cell{display:grid;place-items:center;width:38px;height:38px;border-radius:6px;font:400 22px/1 \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Noto Color Emoji\", \"Twemoji Mozilla\", sans-serif;cursor:default} .ds-cell:hover{background:rgba(29,28,29,.06)} .ds-cell.ds-sel{background:#1264a3} .ds-cell:active{animation:ds-pick 140ms cubic-bezier(.2,.8,.3,1) both} @keyframes ds-pick{from{transform:scale(.85)}to{transform:scale(1)}} .ds-foot{display:flex;align-items:center;gap:8px;min-height:40px;padding:6px 12px;background:#f8f8f8;border-top:1px solid rgba(29,28,29,.13)} .ds-big{font:400 22px/1 \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Noto Color Emoji\", \"Twemoji Mozilla\", sans-serif} .ds-name{flex:1} .ds-name b{font-weight:700} .ds-panel kbd{display:inline-flex;align-items:center;justify-content:center;vertical-align:1px;min-width:18px;height:17px;padding:0 4px;border-radius:3px;background:rgba(29,28,29,.07);color:#1d1c1d;font:600 11px/1.55 system-ui, -apple-system, \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, sans-serif} @media (prefers-reduced-motion:reduce){.ds-panel,.ds-cell:active{animation:none}}"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Familiar Colon",
+    "overview": "The emoji helper every chat user already knows, executed at the finish of the app it sits beside. Typing \":\" opens what Slack users expect to see: a white card headed \"Emoji matching :thu\", a grid of emoji with the chosen one on a solid blue square, and a footer that shows that emoji large with its :name:. Nothing has to be learned, and nothing is invented for its own sake. This is the category standard, executed straight, with Slack as the quality bar. It shares Slack's idiom (ink, greys, blue selection, green switches, hairlines, 8px cards) and never its branding: no logo, no wordmark, no trade dress beyond the convention.\n\nThe system is flat, white and quiet. Surfaces are white (dark grey at night), text is near-black ink with one grey for everything secondary, borders are light hairlines, and there are exactly two colours with jobs: blue means \"this one is selected or this is a link\", green means \"this is on\" or \"this is the action\". Density is a preferences pane: single column, labelled rows divided by hairlines, a control at the right of each row.\n\nTwo surfaces share one world under different constraints. The toolbar popup and options page are React with shadcn components on the theme tokens, following the system's light or dark setting. The in-page grid lives in a closed shadow root on other people's websites, uses system fonts only, and carries its own literal light and dark tokens, chosen from the background behind the text box rather than from the browser theme.",
+    "keyCharacteristics": [
+      "White cards, ink text, one grey, hairline borders; flat everywhere except the floating in-page card.",
+      "Blue (#1264a3 family) for selection, selected segments, On badges and link actions; its pale tint for selected and hover fills.",
+      "Green for switches in the on state and for the primary action.",
+      "System sans throughout; colour emoji fonts only for emoji.",
+      "The in-page grid: 8 columns of 38px cells, header with the query, footer preview with the active emoji and its :name:.",
+      "Key chips for anything you type, drawn the same way in the grid, popup and options."
+    ],
+    "rules": [
+      {
+        "name": "The Two Jobs Rule",
+        "body": "Blue means selected or link; green means on or act. Neither colour appears as decoration, a heading colour or a background wash.",
+        "section": "colors"
+      },
+      {
+        "name": "The Blue Square Rule",
+        "body": "The keyboard-selected emoji cell is a solid Selection Blue square on both light and dark pages; hover is only a faint ink wash (6% light, 8% dark) so the two never compete.",
+        "section": "colors"
+      },
+      {
+        "name": "The System Face Rule",
+        "body": "Every surface uses the system sans. The in-page grid in particular injects no web fonts into other sites.",
+        "section": "typography"
+      },
+      {
+        "name": "The Typed-Part Rule",
+        "body": "In an emoji's :name:, the part that matches what was typed is bold (700); the rest stays regular. The grid header bolds the query the same way (\"Emoji matching **:thu**\").",
+        "section": "typography"
+      },
+      {
+        "name": "The One Floating Thing Rule",
+        "body": "Only the in-page panel casts a shadow. Cards inside the popup and options page are outlined, never lifted.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "**Do** keep the selected emoji cell a solid Selection Blue square on light and dark pages, with hover as a faint ink wash only.",
+      "**Do** show the active emoji and its :name: (typed part bold) in the grid's footer preview; it is how a grid of emoji gets its names.",
+      "**Do** use green only for switches in the on state and the primary action, and blue only for selection, selected segments, On badges, links and focus.",
+      "**Do** set everything in the system sans, and keep the in-page grid on system fonts with its own literal tokens.",
+      "**Do** lay settings out as labelled rows with a grey note and the control at the right, divided by hairlines.",
+      "**Do** draw anything the user types as a key chip, and draw the return key as an icon.",
+      "**Do** keep the in-page grid at exactly 8 columns of 38px cells and let a long name wrap instead of widening the card."
+    ],
+    "donts": [
+      "**Don't** show a Slack logo, wordmark or name as branding; the product shares the idiom, not the identity.",
+      "**Don't** inject web fonts or page-level styles into other sites; the grid lives in its shadow root.",
+      "**Don't** add shadows to cards in the popup or options page; only the floating in-page panel is lifted.",
+      "**Don't** add eyebrows, uppercase tracked labels or decorative flourishes; group labels are sentence case, grey and semibold.",
+      "**Don't** use green for links or blue for switches; the two accents never trade jobs."
+    ]
+  }
+}
